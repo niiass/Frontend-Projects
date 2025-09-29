@@ -1,0 +1,209 @@
+.main-title{
+    background-color:#1f3748;
+    font-family: 'Bubblegum Sans', cursive;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Prosto One', cursive;
+    text-align: center;
+    color: #E5C685;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border-color: black;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-items: space-between;
+    padding: 20px 30px;
+    padding-top: 50px;
+    outline: solid white 2px;
+    border-radius: 15px;
+    border: solid 2px;
+    position: fixed;
+}
+
+.nav{
+    flex: 1;
+    text-align: right;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin-right: 70px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color:#E5C685;
+    font-family: sans-serif;
+}
+
+nav ul li button{
+    font-size: 20px;
+    color:#E5C685;
+    outline: none;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+nav{
+    width: 100%;
+    margin: auto;
+}
+
+.container ul a{
+    position: relative;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+a:hover{
+    color: white;
+}
+
+a:after{
+    content: "";
+    position: absolute;
+    background-color: white;
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    transition: 0.3s;
+}
+
+a:hover:after{
+    width: 100%;
+}
+
+.container{
+    background-color: #0d2026;
+}
+
+#picture{
+    width: 300px;
+    height: 300px;
+    z-index: 3;
+    position: absolute;
+}
+
+.info{
+    position: absolute;
+    font-size: 25px;
+    width: 300px; 
+    text-align: center;
+    color: #E5C685;
+}
+
+.info:hover{
+    font-size: 35px;
+}
+
+.info:after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    transition: 0.3s;
+}
+
+.info:hover::after{
+    width: 100%;
+}
+
+
+#bgimage{
+    place-content: center;
+    text-align: center;
+    min-height: 580px;
+    position: relative;
+    isolation: isolate;
+}
+
+#bgimage::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://live-production.wcms.abc-cdn.net.au/e1a585b0c07229f9d2cf84f796cfbdd7?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=44&width=862&height=485);
+    background-size: cover;
+    background-position: center;
+}
+
+
+#infobgimage{
+    text-align: center;
+    min-height: 3750px;
+    position: relative;
+    isolation: isolate;
+    background-size: contain;
+    background-repeat: repeat-y;
+    height: 100%;
+    padding-top: 80px;
+}
+
+#infobgimage::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://library.sportingnews.com/styles/twitter_card_120x120/s3/2022-09/World%20Cup%20trophy%20cropped%20022822.jpg?itok=SR47GRqp);
+    background-size: contain;
+    background-position: center;
+
+}
+
+
+.blog-section{
+    width: 200%;
+    padding-left: 21%;
+    padding-top: 5%;
+}
+
+.blog-section .sectoin-content{
+    width: 85%;
+    margin: 20px auto;
+}
+
+.blog-section .section-content .cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 50px;
+    margin: 25px auto;
+}
+
+.blog-section .section-content .cards .card{
+    width: 100%;
+    background-color: transparent;
+    position: relative;
+    padding-top: 10px;
+    display: flex;
+
+}
+
+.blog-section .section-content .cards .card .article{
+    padding: 15px 20px;
+}
+
+.blog-section .section-content .cards .card .article p{
+    font-size: 30px;
+    color: #E5C685;
+}

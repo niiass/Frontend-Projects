@@ -1,0 +1,48 @@
+.blog-section{
+    width: 200%;
+    padding-left: 20%;
+}
+
+.blog-section .sectoin-content{
+    width: 85%;
+    padding: 0%;
+}
+
+.blog-section .section-content .cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.blog-section .section-content .cards .card{
+    width: 100%;
+    background-color: #808080;
+    position: static;
+    display: flex;
+}
+
+.blog-section .section-content .cards img{
+    width: 100%;
+    height: auto;
+}
+
+.blog-section .section-content .cards .card .article{
+    place-content: center;
+}
+
+.blog-section .section-content .cards .card .article h4{
+    font-size: 24px;
+    color:black;
+    padding-left: 70px;
+}
+
+.blog-section .section-content .cards .card .article p{
+    font-size: 16px;
+    margin: 10px 0px;
+    color: black;
+    padding-left: 70px;
+}
+
+.blog-section .section-content .cards .card:hover{
+    background-color: #D6C7B2;
+    transition: 0.5s;
+}

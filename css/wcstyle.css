@@ -1,0 +1,504 @@
+.paragraph {
+    width: 70%;
+    margin-left: 15%;
+    color: white;
+    border-radius: 10px;
+    font-size: 25px;
+    font-family: 'Bubblegum Sans', cursive;
+    font-family: 'Montserrat', sans-serif;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    padding-top: 50px;
+}
+
+.stage {
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/b/bf/Uruguay_goal_v_argentina_1930.jpg);
+    background-size: cover;
+    position: absolute;
+    width: 70%;
+    margin-left: 15%;
+    height: 100%;
+}
+
+.stage .h1 {
+    color: white;
+    padding-left: 10%;
+    padding-top: 10%;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+nav{
+    height: 100px;
+    min-width: 450px;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline;
+    margin-right: 70px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color:#E5C685;
+    font-family: sans-serif;
+}
+
+nav ul li button{
+    font-size: 20px;
+    color:#E5C685;
+    outline: none;
+    border-radius: 50px;
+    background: white;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+.bgimg{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/b/bf/Uruguay_goal_v_argentina_1930.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.bgimg34{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg34::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/m/63dd58cd2a8b4cba/original/o7pf35fpsqvco8x0jrqx-jpg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg38{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg38::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/m/1bce34a537ca2965/original/tp3patjojvpdchjcbzpk-jpg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg50{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg50::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://www.sportsnet.ca/wp-content/uploads/2014/06/WC_1950.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg54{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg54::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/m/48dbb1f1cbd52d46/original/mb7rkj9mok2tnedorvog-jpg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg58{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg58::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://i0.wp.com/thesefootballtimes.co/wp-content/uploads/2015/05/pelebrazil.jpg?fit=1600%2C1138&ssl=1);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg62{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg62::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://assets-cms.thescore.com/uploads/image/file/49773/cropped_brasil_1962-World-Cup-final..jpg?ts=1400613669);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg66{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg66::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://www.aljazeera.com/wp-content/uploads/2022/10/000_8YZ7JA.jpg?resize=1800%2C1800);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg70{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg70::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://www.americasquarterly.org/wp-content/uploads/2022/10/GettyImages-1227541383-scaled.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg74{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg74::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://www.sportsnet.ca/wp-content/uploads/2014/06/WC_1974.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg78{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg78::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://e0.365dm.com/18/05/2048x1152/skysports-argentina-world-cup-1978_4323128.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg82{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg82::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/m/69fd51ed4a23f1ae/original/yawkwyqxt6n0icu09aw0-jpg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg86{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg86::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://i0.wp.com/thesefootballtimes.co/wp-content/uploads/2017/03/maradona86.jpg?fit=1600%2C1053&ssl=1);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg90{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg90::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://images.daznservices.com/di/library/DAZN_News/e/67/germany-1990-world-cup-final_1nvuprw2mcgo21xjnpcinvscuw.jpg?t=2100839284&quality=60&w=1280&h=720);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg94{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg94::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://e0.365dm.com/18/05/2048x1152/skysports-brazil-romario-dunga_4324961.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg98{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg98::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://s01.sgp1.digitaloceanspaces.com/large/881814-rprgrylhpu-1528924362.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg02{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg02::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://historyofsoccer.info/wp-content/uploads/2022/08/2002-world-cup.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg06{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg06::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/transform/cb28a453-6610-4617-9a33-c23ae9d5c216/Italy-captain-Fabio-Cannavaro-lifts-the-FIFA-World-Cup-trophy);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg10{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg10::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://digitalhub.fifa.com/m/4fe9506903747cbe/original/hu9ho1q1ihtxl0o7sldn-jpg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg14{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg14::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://img.bundesliga.com/tachyon/sites/2/2022/07/imago0016954029h-scaled.jpg?crop=0px%2C173px%2C2560px%2C1439px);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg18{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg18::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://m.economictimes.com/thumb/msid-65134182,width-1200,height-900,resizemode-4,imgsize-130867/kylian-mbappe.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bgimg22{
+    place-content: center;
+    text-align: center;
+    min-height: 750px;
+    position: relative;
+    isolation: isolate;
+}
+
+.bgimg22::after{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset:0;
+    opacity: 20%;
+
+    background-image: url(https://img.olympicchannel.com/images/image/private/f_auto/t_s_pog_staticContent_hero_lg/primary/eheljjqkg3yslqawuqjj);
+    background-size: cover;
+    background-position: center;
+}
